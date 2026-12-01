@@ -1,0 +1,175 @@
+body {
+    background-color: #4b4b4b;
+    color: white;
+    font-family: 'Press Start 2P', cursive;
+    text-align: center;
+}
+
+nav {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+    background-color: #4b4b4b;
+    gap: 20px;
+}
+
+nav h1 {
+    color: #f9d600;
+    font-size: 25px;
+    margin: 0;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    font-size: 10px;
+    margin-left: 20px;
+}
+
+.nes-container img {
+    width: 100%;
+    display: block;
+}
+
+header nav.nes-container {
+    border: none;
+    box-shadow: none;
+}
+
+.portada {
+    width: 60%;
+    margin: 30px auto;
+    text-align: center;
+}
+
+.portada img {
+    width: 100%;
+    display: block;
+    margin-bottom: 25px;
+}
+
+.seccion {
+    display: none;
+}
+
+#inicio {
+    display: block;
+}
+
+.seccion:target {
+    display: block;
+}
+
+body:has(.seccion:target) #inicio:not(:target) {
+    display: none;
+}
+
+.equipo {
+    display: flex;
+    justify-content: space-between;
+    gap: 20px;
+    width: 60%;
+    margin: 30px auto;
+}
+
+.integrante {
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    flex: 1;
+    min-width: 0;
+    box-sizing: border-box;
+    flex-wrap: wrap;
+}
+
+.integrante img {
+    width: 100px;
+    height: 100px;
+    object-fit: cover;
+    flex-shrink: 0;
+}
+
+.integrante p {
+    text-align: left;
+    margin: 0;
+    min-width: 0;
+    overflow-wrap: break-word;
+    line-height: 1.8;
+}
+
+.historia {
+    width: 80%;
+    margin: 30px auto;
+    line-height: 2;
+}
+
+#inicio .historia {
+    width: 60%;
+    min-height: 300px;
+    margin: 30px auto;
+    box-sizing: border-box;
+    text-align: justify;
+}
+#proceso > .nes-container {
+    width: 60%;
+    margin: 30px auto;
+    box-sizing: border-box;
+}
+
+.contenido-historia {
+    display: flex;
+    align-items: center;
+    gap: 20px;
+}
+
+.contenido-historia p {
+    text-align: justify;
+}
+
+#proceso .lists ul {
+    list-style-type: disc;
+    list-style-position: inside;
+}
+#proceso .lists li {
+    text-align: left;
+}
+#personajes .lists ul {
+    list-style-type: disc;
+    list-style-position: inside;
+}
+
+#personajes .lists li {
+    text-align: left;
+}
+.nes-container img.imagen-proceso {
+    width: 60%;
+    height: auto;
+    display: block;
+    margin: 20px 0;
+}
+@media (max-width: 600px) {
+    .portada,
+    #inicio .historia, proceso
+    #proceso > .nes-container {
+        width: 90%;
+        max-width: 100%;
+        box-sizing: border-box;
+       font-size: small;
+    }
+
+    .equipo {
+        width: 90%;
+        flex-direction: column;
+    }
+
+    .integrante {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .integrante p {
+        text-align: center;
+    }
+    
+}

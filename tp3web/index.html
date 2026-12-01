@@ -1,0 +1,132 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <link href="https://unpkg.com/nes.css@2.3.0/css/nes.min.css" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <header>
+
+        <nav class="nes-container">
+
+            <h1>LA EMBOSCADA</h1>
+
+            <div>
+                <a href="#inicio" class="nes-btn">INICIO</a>
+                <a href="#proceso" class="nes-btn">PROCESO</a>
+                <a href="#personajes" class="nes-btn">PERSONAJES</a>
+
+            </div>
+            <section id="inicio" class="seccion">
+                <div class="nes-container portada">
+                    <p class="title">PRUEBA NUESTRO JUEGO</p>
+
+                    <img src="img/jueguito.png" alt="juego">
+                    <button class="nes-btn is-warning" data-sketch="tpfinalparte2/index.html">JUGAR</button>
+                </div>
+                <h2>HISTORIA</h2>
+
+                <div class="nes-container is-dark historia">
+                    <p>
+                        El juego nació a partir de la aventura gráfica basada en el cuento "El jardín de senderos que se
+                        bifurcan" de Jorge Luis Borges. La historia sigue a Yu Tsun, un espía chino que, durante la
+                        Primera Guerra Mundial, intenta transmitir un mensaje secreto mientras escapa de Richard Madden
+                        y sus hombres.
+                        En nuestra adaptación, tomamos ese momento de persecución y lo convertimos en un videojuego de
+                        acción estilo beat 'em up. El jugador controla a Yu Tsun y debe enfrentarse a los secuaces que
+                        intentan detenerlo, avanzando por el escenario hasta llegar al final de la emboscada para poder
+                        subirse al tren.
+                    </p>
+                    <img src="img/gameplay.png" alt="Escena del juego" width="250">
+                </div>
+                <section id="integrantes">
+                    <h2>INTEGRANTES</h2>
+
+                    <div class="equipo">
+
+                        <div class="nes-container is-dark integrante">
+                            <img src="img/yo.jpeg" alt="Integrante 1">
+                            <p>Serena Gerace</p>
+                        </div>
+
+                        <div class="nes-container is-dark integrante">
+                            <img src="img/yo2.jpeg" alt="Integrante 2">
+                            <p>María Paz García</p>
+                        </div>
+
+
+                    </div>
+                </section>
+            </section>
+            <section id="proceso" class="seccion">
+                <div class="nes-container is-dark with-title">
+                    <p class="title">PROCESO</p>
+
+                    <div class="lists">
+                        <ul class="nes-list is-disc">
+                            <li><span class="nes-text is-primary">1_Contextuar el juego:</span>
+                                Inspirado en el cuento "El jardín de senderos que se bifurcan". El punto de partida del juego el momento de huida y persecucion de Yu Tsun, un espia chino que intenta cumplir con su mision meintras intenta escapar de quienes lo persiguen
+                            
+                                <img src="img/pantalla.png" class="imagen-proceso" alt="Contexto del juego">
+                            </li>
+                            <li><span class="nes-text is-primary">2_Elección del tipo de juego:</span>
+                                Elegimos el genero Beat em Up porque permitia representar el momento de persecucion y enfrentamiento fisico de una manera dinamica y directa, con combates cuerpo a cuesrpo y multiples enemigos que el jugador debe derrotar
+
+                                <img src="img/beat.jpg" class="imagen-proceso" alt="Beat 'em up">
+                            </li>
+                            <li><span class="nes-text is-primary">3_Diseño del escenario:</span>
+                                La ambientacion busca volver a esta parte de la historia en aquella estacion de tren, con una estetica visual que nos lleva a la epoca en la que transcurre la historia
+
+                                <img src="img/fondo2.png" class="imagen-proceso" alt="escenario del juego">
+                            </li>
+                            <li><span class="nes-text is-primary">4_Diseño de sprites:</span>
+                                Yendo con una estetica pixel art, los diferentes sprites nos permiten representar sus diferentes acciones y estados dentro del juego. Yu Tsun puede moverse, saltar, atacar y morir. Mientras que los enemigos tienen sus propias animaciones de desplazamiento y combate. Yendo con una estetica pixel art.
+
+                                <img src="img/sprites.png" class="imagen-proceso" alt="Beat 'sprites">
+                            </li>
+                            <li><span class="nes-text is-primary">5_Desarrollo del juego:</span>
+                                El juego se construye controlando a Yu Tsun, quien debe moverse por el escenarioe esquivando los ataques enemigos y combatiendolos para poder avanzar Se organiza en dos oleadas de enemigos que van aumentando el desafio. La partida puede finalizar al Yu Tsun perder todas sus vidas, o al derrotar a todos los enemigos de las oleadas y lograr escapar
+                                <img src="img/inicio.png" class="imagen-proceso" alt="gameplay">
+                            </li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+            <section id="personajes" class="seccion">
+    <div class="nes-container is-dark with-title">
+        <p class="title">PERSONAJES</p>
+
+        <div class="lists">
+            <ul class="nes-list is-disc">
+
+                <li>
+                    <span class="nes-text is-primary">1_Yu Tsun:</span>
+                    Es un espía chino que trabaja para los alemanes durante la Primera Guerra Mundial. Perseguido por el capitán Richard Madden, debe evitar ser capturado.
+                    <img src="img/yutsun.jpeg" class="imagen-proceso" alt="Yu Tsun">
+                </li>
+
+                <li>
+                    <span class="nes-text is-primary">2_Secuaces:</span>
+                    Representan a los hombres que ayudan a Richard Madden y que intentan detener a Yu Tsun durante su escape.
+                    <img src="img/secuaz.jpeg" class="imagen-proceso" alt="Secuaces">
+                </li>
+
+            </ul>
+        </div>
+    </div>
+</section>
+        </nav>
+
+    </header>
+    <script src="sketch-dialog.js"></script>
+</body>
+
+</html>
